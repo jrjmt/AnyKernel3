@@ -4,7 +4,7 @@
 ### AnyKernel setup
 # global properties
 properties() { '
-kernel.string=86hm by reinazhard @ telegram
+kernel.string=NusantaraPRJCT Kernel for GS101
 do.devicecheck=1
 do.modules=0
 do.systemless=1
@@ -17,7 +17,7 @@ device.name4=
 device.name5=
 supported.versions=16
 supported.patchlevels=
-supported.vendorpatchlevels=2025-12
+supported.vendorpatchlevels=2025-12-05
 '; } # end properties
 
 
